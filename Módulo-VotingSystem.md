@@ -10,9 +10,9 @@ En el portal podremos realizar las siguientes tareas:
 
 * Podemos crear tres tipos de elecciones
 
-** Listas Abiertas
-** Referéndum
-** Listas Cerradas
+  * Listas Abiertas
+  * Referéndum
+  * Listas Cerradas
 
 * Cargar votos físicos
 * Control de voto físico y marcado de voto presencial
