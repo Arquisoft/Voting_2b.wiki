@@ -8,7 +8,7 @@ Para acceder al portal del administrador al inciar sesión nos logueamos con **a
 
 En el portal podremos realizar las siguientes tareas:
 
-*Podemos crear tres tipos de elecciones
+* Podemos crear tres tipos de elecciones
 
 ** Listas Abiertas
 ** Referéndum
